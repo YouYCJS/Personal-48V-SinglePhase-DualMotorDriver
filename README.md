@@ -1,4 +1,4 @@
-# 48V Dual Motor Driver System (V2)
+# 48V Dual Motor Driver System
 **48V 듀얼 모터 드라이버 시스템 — 컨트롤 + 파워 보드**
 
 > ⚠️ Private — 직무 프로젝트 기록용
